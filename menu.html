@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مطعم دار الزيتون | القائمة</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- رأس الصفحة وقائمة التنقل -->
+  <header>
+    <a class="logo" href="index.html">مطعم دار الزيتون</a>
+    <nav>
+      <a href="index.html">الرئيسية</a>
+      <a class="active" href="menu.html">القائمة</a>
+      <a href="about.html">عن المطعم</a>
+      <a href="reservation.html">حجز طاولة</a>
+      <button id="theme-button" type="button">الوضع الليلي</button>
+    </nav>
+  </header>
+  <main>
+    <h1>قائمة الطعام</h1>
+    <!-- بطاقات الأطباق -->
+    <section class="grid">
+      <article class="card"><img src="images/grill.svg" alt="رسم توضيحي لطبق مشويات"><h2>مشويات مشكلة</h2><p>كباب وشيش طاووق مع خبز وسلطة.</p></article>
+      <article class="card"><img src="images/rice.svg" alt="رسم توضيحي لطبق أرز ودجاج"><h2>أرز ودجاج</h2><p>أرز مبهر مع دجاج مشوي ومكسرات.</p></article>
+      <article class="card"><img src="images/salad.svg" alt="رسم توضيحي لطبق سلطة"><h2>فتوش</h2><p>خضار طازجة وخبز محمص وسماق.</p></article>
+    </section>
+    <!-- جدول الأسعار -->
+    <section>
+      <h2>الأسعار</h2>
+      <article>
+        <table>
+          <tr><th>الطبق</th><th>السعر</th></tr>
+          <tr><td>مشويات مشكلة</td><td>45 شيكل</td></tr>
+          <tr><td>أرز ودجاج</td><td>35 شيكل</td></tr>
+          <tr><td>فتوش</td><td>15 شيكل</td></tr>
+          <tr><td>عصير ليمون</td><td>10 شيكل</td></tr>
+        </table>
+      </article>
+    </section>
+  </main>
+  <footer><p>&copy; 2026 مطعم دار الزيتون &middot; تصميم نور الهلول</p></footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

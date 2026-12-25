@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مطعم دار الزيتون | حجز طاولة</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- رأس الصفحة وقائمة التنقل -->
+  <header>
+    <a class="logo" href="index.html">مطعم دار الزيتون</a>
+    <nav>
+      <a href="index.html">الرئيسية</a>
+      <a href="menu.html">القائمة</a>
+      <a href="about.html">عن المطعم</a>
+      <a class="active" href="reservation.html">حجز طاولة</a>
+      <button id="theme-button" type="button">الوضع الليلي</button>
+    </nav>
+  </header>
+  <main>
+    <h1>حجز طاولة</h1>
+    <!-- نموذج الحجز -->
+    <section>
+      <article>
+        <form>
+          <label>الاسم الكامل <input type="text" name="name" required></label>
+          <label>رقم الهاتف <input type="tel" name="phone" required></label>
+          <label>البريد الإلكتروني <input type="email" name="email"></label>
+          <label>عدد الأشخاص <select name="guests"><option>2</option><option>4</option><option>6</option><option>أكثر من 6</option></select></label>
+          <label>تاريخ الحجز <input type="date" name="date" required></label>
+          <p>الوقت: <label><input type="radio" name="time" value="lunch"> غداء</label> <label><input type="radio" name="time" value="dinner"> عشاء</label></p>
+          <label><input type="checkbox" name="window"> أفضّل طاولة بجانب النافذة</label>
+          <label>ملاحظات <textarea name="notes" rows="3"></textarea></label>
+          <button class="button" type="submit">إرسال الحجز</button>
+        </form>
+      </article>
+    </section>
+  </main>
+  <footer><p>&copy; 2026 مطعم دار الزيتون &middot; تصميم نور الهلول</p></footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
