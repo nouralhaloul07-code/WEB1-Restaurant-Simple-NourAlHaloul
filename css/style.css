@@ -1,0 +1,89 @@
+/* ملف التنسيق الوحيد لكل الصفحات */
+
+/* متغيرات الألوان */
+:root {
+  --bg: #fdf6ec;
+  --card: #ffffff;
+  --main: #b3541e;
+  --text: #3d2b1f;
+  --border: #ecd9c0;
+}
+/* ألوان الوضع الليلي */
+body.dark-theme {
+  --bg: #211712;
+  --card: #33231a;
+  --main: #f0a35e;
+  --text: #f7ead9;
+  --border: #54382a;
+}
+
+/* إعدادات عامة */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+main { max-width: 900px; margin: 0 auto; padding: 30px 20px 50px; }
+h1, h2 { color: var(--main); margin-bottom: 12px; }
+img { max-width: 100%; }
+
+/* رأس الصفحة والتنقل (Flexbox) */
+header {
+  display: flex; justify-content: space-between; align-items: center;
+  flex-wrap: wrap; gap: 12px; padding: 16px 30px;
+  background-color: var(--card);
+  border-bottom: 2px solid var(--main);
+}
+.logo { font-size: 1.3rem; font-weight: bold; color: var(--main); text-decoration: none; }
+nav { display: flex; align-items: center; flex-wrap: wrap; gap: 18px; }
+nav a { color: var(--text); text-decoration: none; transition: color 0.25s ease; }
+nav a:hover, nav a.active { color: var(--main); font-weight: bold; }
+#theme-button, .button {
+  font-family: inherit; cursor: pointer; text-decoration: none;
+  color: #ffffff; background-color: var(--main);
+  border: none; border-radius: 8px; padding: 8px 16px;
+  transition: opacity 0.25s ease;
+}
+#theme-button:hover, .button:hover { opacity: 0.85; }
+
+/* قسم الترحيب (Flexbox) */
+.hero { display: flex; align-items: center; gap: 24px; margin-bottom: 30px; }
+.hero img { width: 280px; }
+.hero p { margin-bottom: 16px; }
+
+/* البطاقات (Grid) */
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.card {
+  background-color: var(--card); border: 1px solid var(--border);
+  border-radius: 12px; padding: 20px; text-align: center;
+  transition: transform 0.25s ease;
+}
+.card:hover { transform: translateY(-4px); }
+.card img { width: 90px; margin-bottom: 10px; }
+.card ul { list-style: none; }
+
+/* الجدول */
+table { width: 100%; border-collapse: collapse; background-color: var(--card); }
+th, td { border: 1px solid var(--border); padding: 10px; text-align: center; }
+th { background-color: var(--main); color: #ffffff; }
+
+/* نموذج الحجز */
+form { display: grid; gap: 14px; max-width: 500px; }
+input, select, textarea {
+  width: 100%; font-family: inherit; padding: 9px;
+  color: var(--text); background-color: var(--card);
+  border: 1px solid var(--border); border-radius: 8px;
+}
+input[type="radio"], input[type="checkbox"] { width: auto; }
+
+footer { text-align: center; padding: 20px; border-top: 1px solid var(--border); }
+
+/* التجاوب مع الشاشات الصغيرة */
+@media (max-width: 700px) {
+  .hero { flex-direction: column; text-align: center; }
+  .grid { grid-template-columns: 1fr; }
+  header { justify-content: center; }
+}
